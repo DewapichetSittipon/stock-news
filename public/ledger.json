@@ -94,5 +94,29 @@
     "priceUSD": 284.34,
     "units": 7.033832735457551,
     "fxRate": 33.72
+  },
+  {
+    "date": "2026-12-01",
+    "symbol": "VOO",
+    "amountTHB": 4000,
+    "priceUSD": 678.65,
+    "units": 5.8940543726515875,
+    "fxRate": 33.92
+  },
+  {
+    "date": "2026-12-01",
+    "symbol": "SCHD",
+    "amountTHB": 1000,
+    "priceUSD": 35.46,
+    "units": 28.20078962210942,
+    "fxRate": 33.92
+  },
+  {
+    "date": "2026-12-01",
+    "symbol": "QQQM",
+    "amountTHB": 3000,
+    "priceUSD": 274.44,
+    "units": 10.931351114997813,
+    "fxRate": 33.92
   }
 ]
